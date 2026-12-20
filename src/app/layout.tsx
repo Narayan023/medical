@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Noto_Sans_Devanagari } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { pharmacyConfig } from "@/data/pharmacy";
 
@@ -65,6 +66,7 @@ export default function RootLayout({
     >
       <body className="min-h-full bg-[#F3FAF8] text-slate-900 font-sans selection:bg-[#0F766E]/15 selection:text-[#0F766E]">
         {children}
+        <Analytics />
       </body>
     </html>
   );
