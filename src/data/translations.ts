@@ -9,6 +9,7 @@ export interface UiCopy {
   heroSubtitle: string;
   ctaOrderMedicine: string;
   ctaBookBloodTest: string;
+  heroDirectionsLink: string;
   medicineSectionBadge: string;
   medicineSectionTitle: string;
   medicineSectionSubtitle: string;
@@ -77,6 +78,7 @@ export const translations: Record<Language, UiCopy> = {
       "Send your prescription or book a morning home blood sample collection directly on WhatsApp — zero app download needed.",
     ctaOrderMedicine: "Order Medicine (WhatsApp)",
     ctaBookBloodTest: "Book Blood Test",
+    heroDirectionsLink: "Get Exact Store Directions (Google Maps)",
     medicineSectionBadge: "1-Tap WhatsApp Order",
     medicineSectionTitle: "Order Medicines",
     medicineSectionSubtitle:
@@ -153,6 +155,7 @@ export const translations: Record<Language, UiCopy> = {
       "प्रिस्क्रिप्शनचा फोटो पाठवा किंवा सकाळची घरपोच रक्त तपासणी बुक करा — कोणतेही वेगळे अ‍ॅप नको.",
     ctaOrderMedicine: "औषधे मागवा (WhatsApp)",
     ctaBookBloodTest: "रक्त तपासणी बुक करा",
+    heroDirectionsLink: "दुकानाचा अचूक पत्ता आणि दिशा (Google Maps)",
     medicineSectionBadge: "१-टॅप WhatsApp ऑर्डर",
     medicineSectionTitle: "औषधे ऑर्डर करा",
     medicineSectionSubtitle:

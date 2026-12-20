@@ -10,6 +10,8 @@ export interface PharmacyConfig {
   medicalWhatsapp: string;
   labWhatsapp: string;
   displayPhone: string;
+  googleMapsUrl: string;
+  storeCoordinates?: string;
   googleMapsQuery: string;
   showDemoBadge: boolean;
   rating: string;
@@ -46,9 +48,12 @@ export const pharmacyConfig: PharmacyConfig = {
   hoursMr: "दररोज सुरू • रात्री १२ वाजेपर्यंत",
   deliveryEn: "Home Delivery Available till 5:00 PM",
   deliveryMr: "होम डिलिव्हरी संध्याकाळी ५ वाजेपर्यंत",
-  medicalWhatsapp: "917499930819", // Replace with your own WhatsApp number for testing first
-  labWhatsapp: "91XXXXXXXXXX", // Replace with your own number for testing, or 917499930819 for live handover
-  displayPhone: "+91 7499930819",
+  medicalWhatsapp: "919373813910",
+  labWhatsapp: "919373813910",
+  displayPhone: "+91 9373813910",
+  googleMapsUrl: "https://maps.app.goo.gl/PjxRar2MEBsf8vHC6?g_st=ac",
+  // Optional: paste "lat,lng" (e.g., "18.7052,73.8541") to launch Google Maps directly into turn-by-turn Directions mode
+  storeCoordinates: "",
   googleMapsQuery: "Moraya Medical Alandi Fata Nighoje Pune",
   showDemoBadge: true,
   rating: "5.0",

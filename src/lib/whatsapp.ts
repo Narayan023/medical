@@ -5,8 +5,16 @@ export function buildWhatsappUrl(phone: string, message: string): string {
   return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
 }
 
-export function buildMapsSearchUrl(query: string = pharmacyConfig.googleMapsQuery): string {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+export function buildStoreDirectionsUrl(): string {
+  const coords = pharmacyConfig.storeCoordinates?.trim();
+  if (coords) {
+    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(coords)}`;
+  }
+  const directUrl = pharmacyConfig.googleMapsUrl?.trim();
+  if (directUrl) {
+    return directUrl;
+  }
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(pharmacyConfig.googleMapsQuery)}`;
 }
 
 export function buildTelHref(displayPhone: string = pharmacyConfig.displayPhone): string {

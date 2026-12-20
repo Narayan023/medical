@@ -27,7 +27,7 @@ import {
 } from "@/data/pharmacy";
 import { Language, translations } from "@/data/translations";
 import {
-  buildMapsSearchUrl,
+  buildStoreDirectionsUrl,
   buildTelHref,
   buildWhatsappUrl,
   formatClinicInquiryMessage,
@@ -255,6 +255,16 @@ export function PharmacyStorefront() {
                 <span>{t.ctaBookBloodTest}</span>
               </button>
             </div>
+
+            <a
+              href={buildStoreDirectionsUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2.5 flex min-h-[40px] w-full items-center justify-center gap-2 rounded-xl border border-teal-900/10 bg-[#F3FAF8] px-3.5 py-2 text-xs font-bold text-[#0F766E] transition hover:bg-teal-100/60"
+            >
+              <Navigation className="h-3.5 w-3.5 shrink-0" />
+              <span>{t.heroDirectionsLink}</span>
+            </a>
           </section>
 
           {/* Section 1: 1-Tap WhatsApp Medicine Order Card */}
@@ -720,7 +730,7 @@ export function PharmacyStorefront() {
               </a>
 
               <a
-                href={buildMapsSearchUrl()}
+                href={buildStoreDirectionsUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-[#F3FAF8] px-3 py-2 text-xs font-bold text-[#0F766E] transition hover:bg-teal-100/70 active:scale-[0.99]"
